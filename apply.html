@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiseNext Mentorship - Apply Now</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.PNG" alt="RiseNext Logo" class="logo-img">
+                <span>RiseNext</span>
+            </a>
+            <div class="mobile-menu" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-wrapper" id="navWrapper">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="success_stories.html">Success Stories</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-apply">
+                    <a href="apply.html" class="apply-nav-btn">Apply Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Apply to RiseNext</h1>
+                <p>Join our community of mentees and start your journey today</p>
+            </div>
+        </section>
+
+        <section class="apply-page">
+            <div class="container">
+                <div class="apply-two-columns">
+                    <!-- Application Form -->
+                    <div class="apply-form-col">
+                        <h2>Application Form</h2>
+                        <form id="mainApplyForm" class="application-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Full Name *</label>
+                                    <input type="text" id="fullName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address *</label>
+                                    <input type="email" id="email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" id="phone">
+                                </div>
+                                <div class="form-group">
+                                    <label>Age *</label>
+                                    <input type="number" id="age" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Are you a refugee in Rwanda?</label>
+                                <select id="refugeeStatus">
+                                    <option value="no">No</option>
+                                    <option value="yes">Yes</option>
+                                    <option value="prefer-not">Prefer not to say</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Which camp are you in? (If applicable)</label>
+                                <input type="text" id="camp" placeholder="e.g., Mugombwa, Mahama, Kiziba">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Applying as *</label>
+                                <select id="applyType" required>
+                                    <option value="">Select one</option>
+                                    <option value="mentee">Mentee (seeking mentorship)</option>
+                                    <option value="mentor">Mentor (volunteer to guide others)</option>
+                                    <option value="service">Service (Application support)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>What program are you interested in? *</label>
+                                <select id="program" required>
+                                    <option value="">Select program</option>
+                                    <option value="mentorship">Mentorship Program</option>
+                                    <option value="application-review">Application Review Services</option>
+                                    <option value="workshops">Workshops & Training</option>
+                                    <option value="scholarship">Scholarship Application Support</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Why do you want to join RiseNext? *</label>
+                                <textarea id="reason" rows="4" required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>What are your educational/career goals? *</label>
+                                <textarea id="goals" rows="3" required></textarea>
+                            </div>
+
+                            <button type="submit" class="submit-btn">Submit Application →</button>
+                        </form>
+                    </div>
+
+                    <!-- Info Sidebar -->
+                    <div class="apply-info-col">
+                        <div class="info-card">
+                            <i class="fas fa-clock"></i>
+                            <h3>What Happens Next?</h3>
+                            <p>After you submit your application, our team will review it within 5-7 business days. If selected, you'll be invited for a brief orientation session.</p>
+                        </div>
+
+                        <div class="info-card">
+                            <i class="fas fa-question-circle"></i>
+                            <h3>Have Questions?</h3>
+                            <p>Contact us at <strong>0780 385 787</strong> or email <strong>info@risenext.org</strong></p>
+                        </div>
+
+                        <div class="info-card highlight">
+                            <i class="fas fa-heart"></i>
+                            <h3>For Refugees</h3>
+                            <p>We welcome all refugee youth in Rwanda. No documentation barriers. Just bring your willingness to learn and grow.</p>
+                        </div>
+
+                        <div class="info-card">
+                            <i class="fas fa-trophy"></i>
+                            <h3>Our Success</h3>
+                            <p>100+ youth impacted | 50+ refugees supported | 15+ scholarship winners</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="assets/images/logo.PNG" alt="RiseNext Logo" class="footer-logo">
+                <h3>RiseNext Mentorship</h3>
+                <p>Building Africa's next generation one connection at a time.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="success_stories.html">Success Stories</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> 0780 385 787</p>
+                <p><i class="fas fa-envelope"></i> info@risenext.org</p>
+                <p><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/risenext_" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/nextrise-mentorship/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 RiseNext Mentorship. Registered in Kigali, Rwanda.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

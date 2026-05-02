@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiseNext Mentorship - Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.PNG" alt="RiseNext Logo" class="logo-img">
+                <span>RiseNext</span>
+            </a>
+            <div class="mobile-menu" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="nav-wrapper" id="navWrapper">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="success_stories.html">Success Stories</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-apply">
+                    <a href="apply.html" class="apply-nav-btn">Apply Now</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header with Background Image -->
+        <section class="page-header" style="background-image: linear-gradient(135deg, rgba(26,95,122,0.85) 0%, rgba(14,59,79,0.9) 100%), url('assets/images/background.PNG'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+            <div class="container">
+                <h1>Our Gallery</h1>
+                <p>Moments, memories, and milestones from RiseNext community</p>
+            </div>
+        </section>
+
+        <!-- Photo Gallery -->
+        <section class="photo-gallery">
+            <div class="container">
+                <h2 class="section-title">Photo Gallery</h2>
+                
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">All Photos</button>
+                    <button class="filter-btn" data-filter="cohort">Cohorts</button>
+                    <button class="filter-btn" data-filter="workshop">Workshops</button>
+                    <button class="filter-btn" data-filter="graduation">Graduation</button>
+                    <button class="filter-btn" data-filter="team">Team</button>
+                    <button class="filter-btn" data-filter="events">Events</button>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- NEW IMAGES 1-9 -->
+                    <div class="gallery-item" data-category="events">
+                        <img src="assets/images/1.jpg" alt="RiseNext Event 1">
+                        <div class="gallery-overlay">
+                            <h4>RiseNext Community Event</h4>
+                            <p>Kigali, Rwanda</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events">
+                        <img src="assets/images/2.jpg" alt="RiseNext Event 2">
+                        <div class="gallery-overlay">
+                            <h4>Mentorship Session</h4>
+                            <p>One-on-one mentoring in action</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="workshop">
+                        <img src="assets/images/3.jpg" alt="Workshop 3">
+                        <div class="gallery-overlay">
+                            <h4>Leadership Workshop</h4>
+                            <p>Building future leaders</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="workshop">
+                        <img src="assets/images/4.jpg" alt="Workshop 4">
+                        <div class="gallery-overlay">
+                            <h4>Digital Skills Training</h4>
+                            <p>Empowering youth with tech skills</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="graduation">
+                        <img src="assets/images/5.jpg" alt="Graduation 5">
+                        <div class="gallery-overlay">
+                            <h4>Cohort Graduation</h4>
+                            <p>Celebrating our graduates</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="graduation">
+                        <img src="assets/images/6.jpg" alt="Graduation 6">
+                        <div class="gallery-overlay">
+                            <h4>Certificate Ceremony</h4>
+                            <p>Proud moment for our mentees</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cohort">
+                        <img src="assets/images/7.jpg" alt="Cohort 7">
+                        <div class="gallery-overlay">
+                            <h4>Cohort Session</h4>
+                            <p>Group learning experience</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cohort">
+                        <img src="assets/images/8.jpg" alt="Cohort 8">
+                        <div class="gallery-overlay">
+                            <h4>Cohort Meeting</h4>
+                            <p>Weekly check-in session</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="events">
+                        <img src="assets/images/9.jpg" alt="Event 9">
+                        <div class="gallery-overlay">
+                            <h4>Community Gathering</h4>
+                            <p>Building connections</p>
+                        </div>
+                    </div>
+
+                    <!-- Cohort Photos -->
+                    <div class="gallery-item" data-category="cohort">
+                        <img src="assets/images/cohort1.PNG" alt="Cohort 1">
+                        <div class="gallery-overlay">
+                            <h4>Cohort 1</h4>
+                            <p>Graduated 2025 - 25 students</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cohort">
+                        <img src="assets/images/cohort2.PNG" alt="Cohort 2">
+                        <div class="gallery-overlay">
+                            <h4>Cohort 2</h4>
+                            <p>Completed 2026 - 32 graduates</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cohort">
+                        <img src="assets/images/cohort3.PNG" alt="Cohort 3">
+                        <div class="gallery-overlay">
+                            <h4>Cohort 3</h4>
+                            <p>Current cohort - 40 mentees</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cohort">
+                        <img src="assets/images/cohort1class.jpg" alt="Cohort 1 Class">
+                        <div class="gallery-overlay">
+                            <h4>Cohort 1 Class</h4>
+                            <p>First cohort class photo</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="cohort">
+                        <img src="assets/images/cohort22.PNG" alt="Cohort 2 Group">
+                        <div class="gallery-overlay">
+                            <h4>Cohort 2 Group</h4>
+                            <p>Group photo session</p>
+                        </div>
+                    </div>
+
+                    <!-- Team Photos (Keeping existing) -->
+                    <div class="gallery-item" data-category="team">
+                        <img src="assets/images/amina.PNG" alt="Amina Bashiri Mkova">
+                        <div class="gallery-overlay">
+                            <h4>Amina Bashiri Mkova</h4>
+                            <p>Managing Director</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="team">
+                        <img src="assets/images/joselyto.PNG" alt="Baho Kemana">
+                        <div class="gallery-overlay">
+                            <h4>Baho Kemana Joselyto</h4>
+                            <p>Finance Director</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="team">
+                        <img src="assets/images/nimko.PNG" alt="Nimco Ibrahim">
+                        <div class="gallery-overlay">
+                            <h4>Nimco Ibrahim</h4>
+                            <p>Marketing Director</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="team">
+                        <img src="assets/images/obed.PNG" alt="Obed Korusenge">
+                        <div class="gallery-overlay">
+                            <h4>Nsanzimfura Obed</h4>
+                            <p>Operations Director</p>
+                        </div>
+                    </div>
+
+                    <!-- Success Story Photos (Keeping existing) -->
+                    <div class="gallery-item" data-category="graduation">
+                        <img src="assets/images/isaac.PNG" alt="Kwizera Isaac">
+                        <div class="gallery-overlay">
+                            <h4>Kwizera Isaac</h4>
+                            <p>Mastercard Foundation Scholar</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="graduation">
+                        <img src="assets/images/faustin.PNG" alt="Faustin">
+                        <div class="gallery-overlay">
+                            <h4>Faustin KAGIRANEZA</h4>
+                            <p>Jim Leech Fellow</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="graduation">
+                        <img src="assets/images/bella.PNG" alt="Christa Bella">
+                        <div class="gallery-overlay">
+                            <h4>Christa Bella Gateka</h4>
+                            <p>Mastercard Foundation Scholar</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="graduation">
+                        <img src="assets/images/ben.PNG" alt="Mucyo Ben">
+                        <div class="gallery-overlay">
+                            <h4>Mucyo Ben</h4>
+                            <p>Mastercard Foundation Scholar</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="graduation">
+                        <img src="assets/images/james.PNG" alt="James">
+                        <div class="gallery-overlay">
+                            <h4>James</h4>
+                            <p>ALU Scholar - Courage Over Luck</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Gallery -->
+        <section class="video-gallery-section">
+            <div class="container">
+                <h2 class="section-title">Video Gallery</h2>
+                <div class="video-grid">
+                    <div class="video-card" onclick="playVideo('https://www.youtube.com/embed/demo1')">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <img src="assets/images/cohort3.PNG" alt="Cohort 3 Video">
+                        </div>
+                        <h3>Cohort 3 Orientation Day</h3>
+                        <p>Welcoming our newest cohort</p>
+                    </div>
+
+                    <div class="video-card" onclick="playVideo('https://www.youtube.com/embed/demo2')">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <img src="assets/images/isaac.PNG" alt="Success Story">
+                        </div>
+                        <h3>Success Story: Kwizera Isaac</h3>
+                        <p>From Mugombwa Camp to University</p>
+                    </div>
+
+                    <div class="video-card" onclick="playVideo('https://www.youtube.com/embed/demo3')">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play-circle"></i>
+                            <img src="assets/images/faustin.PNG" alt="Faustin Story">
+                        </div>
+                        <h3>Faustin's Journey</h3>
+                        <p>Clinical Psychology & Fellowship</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="lightbox">
+            <span class="close" onclick="closeLightbox()">&times;</span>
+            <img class="lightbox-content" id="lightboxImage">
+            <div id="lightboxCaption" class="lightbox-caption"></div>
+        </div>
+
+        <!-- Video Modal -->
+        <div id="videoModal" class="video-modal">
+            <div class="video-modal-content">
+                <span class="close-video" onclick="closeVideo()">&times;</span>
+                <iframe id="videoFrame" width="100%" height="400" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="assets/images/logo.PNG" alt="RiseNext Logo" class="footer-logo">
+                <h3>RiseNext Mentorship</h3>
+                <p>Building Africa's next generation one connection at a time.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="success_stories.html">Success Stories</a></li>
+                    <li><a href="apply.html">Apply</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> 0780 385 787</p>
+                <p><i class="fas fa-envelope"></i> info@risenext.org</p>
+                <p><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://instagram.com/risenext_" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/company/nextrise-mentorship/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 RiseNext Mentorship. Registered in Kigali, Rwanda.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
